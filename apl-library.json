@@ -1,0 +1,20 @@
+{
+  "name": "aliyun_python_sdk_ecs",
+  "package": "aliyun-python-sdk-ecs",
+  "version": "1.0.0",
+  "title": "مكتبة aliyun_python_sdk_ecs — مكتبة aliyunsdkecs للغة APL للغة APL",
+  "description": "مكتبة aliyunsdkecs للغة APL. كلمات عربية للغة APL تلف حزمة aliyunsdkecs.",
+  "entry": "aliyun_python_sdk_ecs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aliyun-python-sdk-ecs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aliyun_python_sdk_ecs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aliyun_python_sdk_ecs"
+}
